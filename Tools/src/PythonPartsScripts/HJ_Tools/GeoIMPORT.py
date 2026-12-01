@@ -124,8 +124,7 @@ def create_element(build_ele, _doc):
             offset_y * 1000 - project_offset.Y,
             -project_offset.Z
         )
-        
-        
+
         _status(build_ele, _summary(data))
         return CreateElementResult(
             elements=elements,
@@ -133,5 +132,5 @@ def create_element(build_ele, _doc):
             placement_point=placement,
         )
     except Exception as exc:
-        _status(build_ele, f"Import nicht möglich: {exc}")        
+        _status(build_ele, f"Import nicht möglich: {exc}")
         return CreateElementResult()

@@ -1,0 +1,17 @@
+{
+	"python.analysis.extraPaths": [
+		"C:/ProgramData/Nemetschek/Allplan/2027/Etc/PythonPartsFramework",
+		"C:/ProgramData/Nemetschek/Allplan/2027/Etc/PythonPartsFramework/GeneralScripts",
+		"C:/ProgramData/Nemetschek/Allplan/2027/Etc/PythonPartsFramework/InterfaceStubs",
+		"C:/ProgramData/Nemetschek/Allplan/2027/Etc/PythonParts-site-packages",
+		"${workspaceFolder}/Tools/src/PythonPartsScripts"
+	],
+    "python.defaultInterpreterPath": "C:/Program Files/Allplan/Allplan 2027/Prg/Python/Python.exe",
+    "python-envs.pythonProjects": [
+        {
+            "path": ".",
+            "envManager": "ms-python.python:system",
+            "packageManager": "ms-python.python:pip"
+        }
+    ]
+}
