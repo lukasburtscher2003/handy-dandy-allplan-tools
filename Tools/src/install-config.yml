@@ -46,6 +46,15 @@ tools:
       small: PythonPartsActionbar\HJ_Tools\modelcheck_24x24.png
       large: PythonPartsActionbar\HJ_Tools\modelcheck_128x128.png
 
+  - id: quickmeasure
+    pyp: Library\HJ_Tools\QuickMEASURE.pyp
+    display-name:
+      de: Schnelle Abmessung
+      en: Quick Measure
+    icons:
+      small: PythonPartsActionbar\HJ_Tools\quickmeasure_24x24.png
+      large: PythonPartsActionbar\HJ_Tools\quickmeasure_128x128.png
+
 task-area:
   display-name:
     de: HJ Tools
@@ -56,3 +65,4 @@ task-area:
     - urbgen
     - geoimport
     - modelcheck
+    - quickmeasure
