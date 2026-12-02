@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="de">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>QuickMEASURE | HJ Support</title>
+		<link rel="stylesheet" href="assets/style.css">
+		<script src="assets/support.js?v=3" defer></script>
+	</head>
+	<body>
+		<header class="header" data-header></header>
+		<div class="layout">
+			<nav class="sidebar" aria-label="Hauptnavigation" data-navigation>
+				<div class="label">Anleitung</div>
+				<a class="sub" href="#start">1. Werkzeug starten</a>
+				<a class="sub" href="#auswahl">2. Auswahlmodus</a>
+				<a class="sub" href="#mengen">3. Mengen ablesen</a>
+				<a class="sub" href="#hilfe">4. Hinweise und Hilfe</a>
+				<noscript><a href="index.html">Zur Übersicht</a></noscript>
+			</nav>
+			<main>
+				<div class="breadcrumb">Support / QuickMEASURE</div>
+				<div class="hero">
+					<div class="eyebrow">Werkzeugdokumentation · Version 1.0</div>
+					<h1>QuickMEASURE</h1>
+					<p>Bauteilattribute und Mengen schnell direkt in der Allplan-Palette ablesen, ohne einen Report zu erstellen.</p>
+				</div>
+				<section class="panel" id="start">
+					<h2><span class="step">1</span>Werkzeug starten</h2>
+					<ol>
+						<li>QuickMEASURE über <b>HJ Tools → Schnelle Abmessung</b> in der Actionbar oder über Bibliothek → Privat → HJ_Tools öffnen.</li>
+						<li>Ein Bauteil anklicken. Die Einzelauswahl ist standardmäßig aktiv.</li>
+						<li>Den Bereich <b>Mengen</b> in der Palette öffnen und die Ergebnisse ablesen.</li>
+					</ol>
+					<div class="note">Das Werkzeug verändert keine Bauteile und erzeugt keine neuen Modellobjekte.</div>
+				</section>
+				<section class="panel" id="auswahl">
+					<h2><span class="step">2</span>Auswahlmodus</h2>
+					<div class="table-wrap">
+						<table>
+							<thead><tr><th>Funktion</th><th>Verhalten</th></tr></thead>
+							<tbody>
+								<tr><td>Einzelauswahl</td><td>Jeder neue Klick ersetzt das zuvor ausgewählte Element.</td></tr>
+								<tr><td>Mehrfachauswahl</td><td>Weitere Bauteile einzeln oder über einen Auswahlbereich hinzufügen. Erneut ausgewählte Elemente werden aus der Menge entfernt.</td></tr>
+								<tr><td>Reset</td><td>Leert die aktuelle Auswahl und die Mengenanzeige.</td></tr>
+							</tbody>
+						</table>
+					</div>
+					<p>Über den Button des Auswahlmodus zwischen Einzel- und Mehrfachauswahl wechseln. Beim Wechsel zurück zur Einzelauswahl bleibt nur das zuletzt hinzugefügte Element erhalten. Ausgewählte Elemente werden temporär hervorgehoben.</p>
+				</section>
+				<section class="panel" id="mengen">
+					<h2><span class="step">3</span>Mengen ablesen</h2>
+					<div class="table-wrap">
+						<table>
+							<thead><tr><th>Anzeige</th><th>Beschreibung</th></tr></thead>
+							<tbody>
+								<tr><td>Ausgewählte Elemente</td><td>Anzahl der aktuell berücksichtigten Elemente.</td></tr>
+								<tr><td>Bezeichnung, Material, Gewerk</td><td>Gemeinsamer Attributwert oder „Unterschiedlich“ bei abweichenden Werten.</td></tr>
+								<tr><td>Länge [m]</td><td>Summe der verfügbaren Längenattribute.</td></tr>
+								<tr><td>Fläche [m²]</td><td>Summe der verfügbaren Flächenattribute.</td></tr>
+								<tr><td>Nettovolumen [m³]</td><td>Summe der verfügbaren Nettovolumenattribute.</td></tr>
+							</tbody>
+						</table>
+					</div>
+					<p>Die Mengen werden auf drei Nachkommastellen angezeigt. Ein Strich bedeutet, dass kein gültiger Wert verfügbar ist.</p>
+					<div class="note">Beispiel: <b>12.500 (2/3)</b> bedeutet, dass nur zwei von drei ausgewählten Elementen einen gültigen Wert für diese Menge besitzen. Die angezeigte Summe ist daher unvollständig.</div>
+				</section>
+				<section class="panel" id="hilfe">
+					<h2><span class="step">4</span>Hinweise und Hilfe</h2>
+					<div class="faq">
+						<details>
+							<summary>Warum wird keine Länge, Fläche oder kein Volumen angezeigt?</summary>
+							<p>QuickMEASURE liest vorhandene Allplan-Attribute aus. Nicht jedes Element besitzt alle Mengenattribute. Das Werkzeug berechnet keine Ersatzwerte aus der Geometrie.</p>
+						</details>
+						<details>
+							<summary>Wie werden mehrschichtige Bauteile berücksichtigt?</summary>
+							<p>Bei der Mehrfachauswahl werden übergeordnete Hyper-Elemente herausgefiltert und doppelte Element-IDs innerhalb derselben Auswahl ignoriert. Prüfe bei mehrschichtigen Bauteilen trotzdem die Anzahl und Mengen der ausgewählten Elemente.</p>
+						</details>
+						<details>
+							<summary>Warum verringert sich die Summe bei erneuter Auswahl?</summary>
+							<p>Im Mehrfachmodus werden bereits enthaltene Elemente bei erneuter Auswahl abgewählt. Mit Reset kannst du jederzeit neu beginnen.</p>
+						</details>
+					</div>
+					<div class="note">Die angezeigten Werte sind eine schnelle Orientierung auf Basis der Bauteilattribute. Für verbindliche Mengenermittlungen sind die geltenden Mengenregeln und die Auswahl zu prüfen. Für Volumenabweichungen und fehlende Attribute steht <a href="modelcheck.html">ModelCHECK</a> zur Verfügung.</div>
+				</section>
+				<div class="navlinks">
+					<a href="index.html">Zur Übersicht</a>
+					<a href="versionen.html">Versionshistorie</a>
+				</div>
+			</main>
+		</div>
+		<footer class="footer" data-footer></footer>
+	</body>
+</html>

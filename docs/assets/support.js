@@ -20,6 +20,12 @@ const tools = [
 		href: "modelcheck.html",
 		version: "1.0",
 		description: "Volumen und wichtige Modellattribute prüfen; fehlerhafte Elemente gezielt finden."
+	},
+	{
+		title: "QuickMEASURE",
+		href: "quickmeasure.html",
+		version: "1.0",
+		description: "Längen, Flächen und Nettovolumen einzelner oder mehrerer Bauteile direkt in der Palette ablesen."
 	}
 ];
 
