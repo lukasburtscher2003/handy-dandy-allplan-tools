@@ -1,7 +1,7 @@
 plugin:
   name: HJ Tools
   UUID: 2d934cb8-9941-4863-8302-d472023100a8
-  version: 2.1.0
+  version: 3.1.0
   developer: lukasburtscher
   default-language: de
   min-allplan-version: 2027
