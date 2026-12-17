@@ -16,7 +16,13 @@ const tools = [
 		description: "Grundstücksgrenzen, Luftbilder und Geländepunkte direkt in Allplan übernehmen."
 	},
 	{
-		title: "ModelCHECK",
+		title: "TerrainGEN",
+        href: "terraingen.html",
+        version: "3.2.0",
+        description: "Geländemodelle aus 3D-Punkten erstellen, Bruchkanten festlegen und das Netz zuschneiden."
+    },
+    {
+        title: "ModelCHECK",
 		href: "modelcheck.html",
 		version: "1.0",
 		description: "Volumen und wichtige Modellattribute prüfen; fehlerhafte Elemente gezielt finden."
@@ -26,7 +32,13 @@ const tools = [
 		href: "quickmeasure.html",
 		version: "1.0",
 		description: "Längen, Flächen und Nettovolumen einzelner oder mehrerer Bauteile direkt in der Palette ablesen."
-	}
+	}, 
+    {
+        title: "ModularSTRETCH",
+        href: "modularstretch.html",
+        version: "0.15.5",
+        description: "3D-Flächen verlängern, Neigungen bearbeiten, Gefälle beschriften und Körper erzeugen."
+    }
 ];
 
 const navigation = [

@@ -1,7 +1,7 @@
 plugin:
   name: HJ Tools
   UUID: 2d934cb8-9941-4863-8302-d472023100a8
-  version: 3.1.0
+  version: 3.2.0
   developer: lukasburtscher
   default-language: de
   min-allplan-version: 2027
@@ -64,6 +64,15 @@ tools:
       small: PythonPartsActionbar\HJ_Tools\modularstretch_24x24.png
       large: PythonPartsActionbar\HJ_Tools\modularstretch_128x128.png
 
+  - id: terraingen
+    pyp: Library\HJ_Tools\TerrainGEN.pyp
+    display-name:
+      de: TerrainGEN
+      en: TerrainGEN
+    icons:
+      small: PythonPartsActionbar\HJ_Tools\terraingen_24x24.png
+      large: PythonPartsActionbar\HJ_Tools\terraingen_128x128.png
+
 task-area:
   display-name:
     de: HJ Tools
@@ -75,4 +84,5 @@ task-area:
     - geoimport
     - modelcheck
     - quickmeasure
+    - terraingen
     - modularstretch

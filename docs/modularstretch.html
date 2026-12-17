@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="de">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>ModularSTRETCH | HJ Support</title>
+		<link rel="stylesheet" href="assets/style.css">
+		<script src="assets/support.js?v=4" defer></script>
+	</head>
+	<body>
+		<header class="header" data-header></header>
+		<div class="layout">
+			<nav class="sidebar" aria-label="Hauptnavigation" data-navigation>
+				<div class="label">Anleitung</div>
+				        <a class="sub" href="#start">1. Rampe verlängern</a>
+        <a class="sub" href="#kontur">2. Ecken und Kanten</a>
+        <a class="sub" href="#bezug">3. An einen Bezug anpassen</a>
+        <a class="sub" href="#hoehe">4. Eine Zielhöhe vorgeben</a>
+        <a class="sub" href="#neigung">5. Neigung ändern oder messen</a>
+        <a class="sub" href="#text">6. Gefälle und Höhen beschriften</a>
+        <a class="sub" href="#koerper">7. Einen Körper erzeugen</a>
+        <a class="sub" href="#hilfe">8. Speichern und Fehler beheben</a>
+<noscript><a href="index.html">Zur Übersicht</a></noscript>
+			</nav>
+			<main>
+				<div class="breadcrumb">Support / ModularSTRETCH</div>
+				<div class="hero">
+					<div class="eyebrow">HJ Tools 2.1.0 · Allplan 2027</div><h1>ModularSTRETCH</h1><p>Bearbeite die Kontur einer Rampe, Bodenplatte oder Gefälledämmung, während die Neigung erhalten bleibt.</p></div>
+<section class="panel" id="start">
+<h2><span class="step">1</span>Rampe verlängern</h2>
+<p>Eine Rampe fällt auf 5,00 m Grundrisslänge um 10 cm. Das entspricht 2 % Gefälle. Wenn du das untere Ende im Grundriss um 1,00 m verlängerst, liegt es anschließend 2 cm tiefer.</p>
+<ol>
+<li>In der Actionbar <b>HJ Tools → ModularSTRETCH</b> öffnen. Alternativ findest du das Werkzeug unter <b>Bibliothek → Privat → HJ_Tools</b>.</li>
+<li>Im Grundriss die ebene 3D-Fläche der Rampe anklicken. Die Kreise markieren die Ecken, die blauen Quadrate die Kantenmitten.</li>
+<li>Das blaue Quadrat am unteren Ende anklicken. Einen Zielpunkt auf der neuen Endkante fangen, im Beispiel 1,00 m weiter in Gefällerichtung.</li>
+<li>Unter <b>Flächeninformationen</b> den Höhenunterschied prüfen. Bei waagerechten Endkanten muss er jetzt 0,12 m betragen. Mit <b>Übernehmen</b> speichern.</li>
+</ol>
+<svg viewBox="0 0 640 178" role="img" aria-label="Schematischer Schnitt. Die Rampe fällt von null über minus zehn auf minus zwölf Zentimeter." style="width:100%;display:block;background:#f5f7fa;border-radius:8px">
+<g font-family="Arial,sans-serif" font-size="16" fill="#192838"><text x="24" y="25" font-size="13">Schnitt · Höhen überhöht</text>
+<path d="M50 54 H590 M50 54 V139 M500 54 V139 M590 54 V139" stroke="#99a7b3" stroke-dasharray="4 4" fill="none"/>
+<path d="M50 54 L500 114" stroke="#263746" stroke-width="5"/><path d="M500 114 L590 126" stroke="#047859" stroke-width="5"/>
+<circle cx="50" cy="54" r="5" fill="#fff" stroke="#263746" stroke-width="2"/><rect x="493" y="107" width="14" height="14" fill="#1265ca"/><rect x="583" y="119" width="14" height="14" fill="#047859"/>
+<text x="60" y="46">±0,00 m</text><text x="270" y="68">2 % Gefälle</text><text x="410" y="94">−0,10 m</text><text x="548" y="104" fill="#04644b">−0,12 m</text><text x="211" y="160">5,00 m Bestand</text><text x="509" y="160" fill="#04644b">+1,00 m</text></g></svg>
+<div class="note"><b>Auswahl prüfen.</b> Du brauchst eine eigenständige ebene 3D-Fläche mit geschlossenem Umriss ohne Öffnungen. Eine Körperoberseite kannst du als Bezug nutzen. Der vorhandene Körper bleibt unverändert.</div>
+</section>
+<section class="panel" id="kontur">
+<h2><span class="step">2</span>Ecken und Kanten</h2>
+<p>Arbeite im Grundriss oder in der Isometrie. Ein Klick startet die Bearbeitung, der nächste bestätigt die Vorschau. Die Farben für Ausgangskontur und Vorschau stellst du unter <b>Konturfarben</b> ein.</p>
+<div class="table-wrap"><table><thead><tr><th>Aufgabe</th><th>Bedienung</th></tr></thead><tbody>
+<tr><td>Ecke verschieben</td><td>Kreis anklicken und Zielpunkt wählen. Die Ecke bleibt in der Flächenebene.</td></tr>
+<tr><td>Kante parallel verschieben</td><td>Blaues Quadrat anklicken und Ziel wählen. Die Nachbarkanten verlängern oder verkürzen sich.</td></tr>
+<tr><td>Versatz eingeben</td><td>Quadrat anklicken, Wert in der Allplan-Dialogzeile eingeben und mit Enter bestätigen. Positive Werte verschieben nach außen, negative nach innen.</td></tr>
+<tr><td>Ecke einfügen</td><td>Strg halten und auf das Quadrat klicken. Strg loslassen und die neue Ecke mit der Maus absetzen.</td></tr>
+<tr><td>Ecke entfernen</td><td>Strg halten und auf einen Kreis klicken. Das Minus zeigt die Löschfunktion an. Mindestens drei Ecken müssen bleiben.</td></tr>
+</tbody></table></div>
+<p>Für beide Strg-Funktionen gibt es auch Buttons unter <b>Kontur</b>. Der numerische Versatz wird senkrecht zur Kante in der geneigten Fläche gemessen. Für ein exaktes Grundrissmaß wie im Rampenbeispiel einen Zielpunkt im Grundriss fangen.</p>
+</section>
+<section class="panel" id="bezug">
+<h2><span class="step">3</span>An einen Bezug anpassen</h2>
+<ol><li>Unter <b>Kontur</b> die gewünschte Funktion starten und das blaue Quadrat der zu ändernden Kante anklicken.</li>
+<li>Bei <b>Bis Bezugskante</b> direkt auf eine gerade Zielkante zeigen. Eine Linie, ein Polyliniensegment oder eine Körperkante ist möglich. Bei <b>Schnitt mit Fläche</b> stattdessen eine ebene Zielseite wählen.</li>
+<li>Die Vorschau prüfen und mit einem Klick bestätigen. Bei überlagerten Kanten in die Isometrie wechseln oder näher heranzoomen.</li></ol>
+<p>Das Werkzeug verlängert die Bezugsgerade oder die beiden Ebenen rechnerisch. Der Schnitt kann deshalb außerhalb der sichtbaren Zielgeometrie liegen. Parallele Ebenen haben keine eindeutige Schnittlinie.</p>
+</section>
+<section class="panel" id="hoehe">
+<h2><span class="step">4</span>Eine Zielhöhe vorgeben</h2>
+<ol><li>Im Tab <b>Fläche bearbeiten</b> den Bereich <b>Absolute Höhe</b> öffnen.</li>
+<li>Die absolute Z-Koordinate in der aktuellen Allplan-Längeneinheit eingeben und bestätigen. Bei Meter als Einheit bedeutet −2,85 eine Höhe von −2,85 m im Modell.</li>
+<li>Den Kreis der gewünschten Ecke anklicken. Für eine weitere Ecke auf derselben Höhe den Button rechts neben dem Eingabefeld verwenden.</li></ol>
+<div class="note">Die Ecke bewegt sich auf dem kürzesten Weg in der Fläche zur Zielhöhe. Dabei ändern sich auch ihre Grundrisskoordinaten. Alle anderen Ecken bleiben fest. Auf einer waagerechten Fläche ist keine andere Höhe erreichbar.</div>
+</section>
+<section class="panel" id="neigung">
+<h2><span class="step">5</span>Neigung ändern oder messen</h2>
+<p>Lege zuerst fest, welche Kante ihre Höhe behalten soll. Bei einer Rampe ist das häufig der Anschluss an die Bodenplatte.</p>
+<ol><li>Unter <b>Neigung ändern</b> die <b>Querneigung [%]</b> eintragen. Von der festen Kante ins Flächeninnere bedeutet <b>+2</b> eine Steigung und <b>−2</b> ein Gefälle von 2 cm je horizontalem Meter.</li>
+<li><b>Neigen um feste Kante</b> wählen und das blaue Quadrat am Anschluss anklicken. Beide Endpunkte dieser Kante bleiben fest.</li>
+<li>Die markierte Kante und die neuen Höhen kontrollieren. Mit einem Klick bestätigen oder mit Esc abbrechen.</li></ol>
+<p><b>Aus zwei Punkten messen.</b> Rechts neben der Querneigung auf das Messsymbol klicken. Erst den 3D-Startpunkt, dann den 3D-Endpunkt fangen. Liegt der Endpunkt tiefer, ist der Messwert negativ. Das Werkzeug trägt den Wert ins Feld ein. Zum Anwenden anschließend die feste Kante wie oben wählen.</p>
+<p>Wenn die feste Kante selbst geneigt ist, kann das stärkste Gefälle der Fläche größer sein als die eingegebene Querneigung.</p>
+</section>
+<section class="panel" id="text">
+<h2><span class="step">6</span>Gefälle und Höhen beschriften</h2>
+<div class="note"><b>Beschriftungen werden sofort geschrieben.</b> Speichere zuerst die fertige Fläche mit <b>Übernehmen</b> und wähle sie erneut aus. So passen die Texte zur gespeicherten Geometrie. Spätere Änderungen aktualisieren die Beschriftung nicht automatisch.</div>
+<ol><li>In den Grundriss wechseln und <b>Beschriftung</b> öffnen.</li>
+<li>Unter <b>Neigungsangaben</b> die gewünschten Einheiten und Nachkommastellen wählen. Für die Beispielrampe entsprechen 2 % rund 1,15°, 20 ‰ oder 1:50.</li>
+<li><b>Neigung absetzen</b> wählen und die Pfeilmitte anklicken. Text und Pfeil werden gemeinsam platziert. Der Pfeil zeigt in die steilste Abwärtsrichtung. Bei einer waagerechten Fläche entfällt er.</li>
+<li><b>Höhenkoten absetzen</b> schreibt die Modellhöhen aller Ecken als 2D-Texte in Metern. Die Kontrollkästchen für Höhenkoten und Kantenlängen steuern die Vorschau.</li></ol>
+<p>Pfeil, Text und Höhenkoten verwenden beim Start den Layer <b>TX_BAU_EIN</b>, sofern er im Projekt vorhanden ist. Du kannst die Layer getrennt ändern. Linienlänge, Symbolgröße und Schriftgrößen sind Papiermaße in Millimetern. Das Endsymbol 108 ist der ausgefüllte Pfeil.</p>
+</section>
+<section class="panel" id="koerper">
+<h2><span class="step">7</span>Einen Körper erzeugen</h2>
+<ol><li>Im Tab <b>Extrusion</b> die Dicke eingeben. <b>Dicke vertikal</b> misst in Z-Richtung. Ohne Haken wird die Dicke senkrecht zur Fläche gemessen. Bei Bedarf <b>Richtung umkehren</b>.</li>
+<li>Mit <b>Körper prüfen</b> die Geometrie und das Volumen kontrollieren.</li>
+<li><b>Neuen Körper erzeugen</b> wählen. Das Drahtmodell in der Isometrie prüfen und mit einem Klick bestätigen.</li>
+<li>Mit <b>Übernehmen</b> den Körper ins Teilbild schreiben. Die Ausgangsfläche bleibt erhalten.</li></ol>
+<p>Die Kopie verwendet die Kontur zum Zeitpunkt der Bestätigung. Wenn du die Kontur danach änderst, musst du die Kopie für die neue Form erneut erzeugen.</p>
+</section>
+<section class="panel" id="hilfe">
+<h2><span class="step">8</span>Speichern und Fehler beheben</h2>
+<ul><li><b>Esc</b> bricht zuerst den laufenden Schritt ab. Beim Verlassen einer geänderten Fläche kannst du die Änderungen übernehmen oder ignorieren.</li>
+<li><b>Rückgängig</b> und <b>Wiederherstellen</b> gelten während der Auswahl auch für abgesetzte Beschriftungen. Nach dem Übernehmen verwendest du die Allplan-Rücknahme.</li>
+<li><b>Zurücksetzen</b> stellt den ursprünglichen Umriss wieder her und verwirft geplante Körper. Bereits geschriebene Texte bleiben auch bei <b>Ignorieren</b> bestehen.</li></ul>
+<h3>Die Kante lässt sich nicht verschieben</h3><p>Prüfe, ob die neue Kontur sich selbst schneidet oder eine Nachbarkante vollständig verschwindet. Wähle einen kleineren Versatz. Liegen drei Ecken auf einer Geraden, kann ein überflüssiger Zwischenpunkt die Berechnung verhindern.</p>
+<h3>Die Flächenwerte unterscheiden sich</h3><p><b>Fläche 3D</b> misst die geneigte Oberfläche. <b>Fläche im Grundriss</b> zeigt ihre horizontale Projektion. Der Umfang folgt den räumlichen Kanten. Der Höhenunterschied ist die Differenz zwischen höchster und tiefster Ecke.</p>
+</section>
+<div class="navlinks">
+					<a href="index.html">Zur Übersicht</a>
+					<a href="versionen.html">Versionshistorie</a>
+				</div>
+			</main>
+		</div>
+		<footer class="footer" data-footer></footer>
+	</body>
+</html>
