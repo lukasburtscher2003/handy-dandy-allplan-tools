@@ -1,7 +1,7 @@
 plugin:
   name: HJ Tools
   UUID: 2d934cb8-9941-4863-8302-d472023100a8
-  version: 2.0.1
+  version: 2.1.0
   developer: lukasburtscher
   default-language: de
   min-allplan-version: 2027
@@ -55,6 +55,15 @@ tools:
       small: PythonPartsActionbar\HJ_Tools\quickmeasure_24x24.png
       large: PythonPartsActionbar\HJ_Tools\quickmeasure_128x128.png
 
+  - id: modularstretch
+    pyp: Library\HJ_Tools\ModularSTRETCH.pyp
+    display-name:
+      de: ModularSTRETCH
+      en: ModularSTRETCH
+    icons:
+      small: PythonPartsActionbar\HJ_Tools\modularstretch_24x24.png
+      large: PythonPartsActionbar\HJ_Tools\modularstretch_128x128.png
+
 task-area:
   display-name:
     de: HJ Tools
@@ -66,3 +75,4 @@ task-area:
     - geoimport
     - modelcheck
     - quickmeasure
+    - modularstretch

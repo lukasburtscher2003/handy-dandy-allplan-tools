@@ -12,3 +12,5 @@ lazrs
 ezdxf
 reportlab
 Pillow
+numpy
+pythoncdt>=2.1.1
